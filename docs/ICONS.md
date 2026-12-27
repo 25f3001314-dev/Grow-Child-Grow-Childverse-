@@ -22,7 +22,7 @@ These pictures show a feature. They do not say that the app wants to harm childr
 
 | File | What it says |
 |---|---|
-| `growing-up.svg` | A child grows from a crawling baby to an adult, and the phone is always there. Used as a soft shadow behind the steps |
+| `growing-up.svg` | A child grows from a sitting baby to an adult, and the phone is always there. Used as a soft shadow behind the steps |
 | `one-in-five.svg` | One child in five faced abuse online |
 | `three-layers.svg` | Three layers of safety around a child |
 | `round-table.svg` | Young people lead, and children can refuse a rule |
