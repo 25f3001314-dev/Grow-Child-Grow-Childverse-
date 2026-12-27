@@ -40,6 +40,10 @@ I would rather you hear this from me.
 - Six people aged 20 and 21 replied to me. Five answered one question, and the sixth answered a later one. This is a small group of people I know. It shows ideas, not facts about all young people.
 - What I wrote about Family Link and game adverts is my own experience.
 
+**The four steps**
+
+- The idea that a child finds it easier to speak for others first is mine. The study I found is about adult women, not children. The trial must test it.
+
 **Films**
 
 - Studies do not agree. In Delhi, students who saw more tobacco in films had more than twice the odds of using it. A later study in southern India found no link. Both are in `sources.csv`.
