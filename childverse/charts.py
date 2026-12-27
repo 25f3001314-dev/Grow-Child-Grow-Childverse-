@@ -6,7 +6,7 @@ import math
 from html import escape
 
 INK, SOFT = "#1c1c1c", "#555555"
-FONT = "Inter, Arial, sans-serif"
+FONT = "Calibri, Carlito, Arial, sans-serif"
 
 
 def text(x, y, s, size=14, weight=400, anchor="start", fill=INK):
@@ -47,7 +47,7 @@ def round_chart(parts, cx, cy, r1, r2, colours, names=True):
 def donut(r):
     s = r["share"]
     order = ["Digital safety"] + sorted((a for a in s if a != "Digital safety"), key=lambda a: -s[a])
-    colours = ["#8fb8ee", "#a9dcbb", "#fbdc9b", "#cbbdf2", "#a8dcd6", "#f9cbab", "#bcd5f6", "#f7c6d7", "#cfe5b0", "#e2cdb6", "#c4cbd9", "#b9e3c8", "#fae3b3"]
+    colours = ["#8fb8ee"] + ["#cfdcea", "#e3eaf2"] * 6      # one strong colour for the slice that matters
     body = round_chart([(a, s[a]) for a in order], 400, 300, 190, 110, colours)
     body += text(400, 312, f"{r['digital']:.1f}", 48, 700, "middle") + text(400, 338, "in 100", 15, anchor="middle", fill=SOFT)
     body += text(24, 556, f"Digital safety: 95% range {r['digital_low']:.0f} to {r['digital_high']:.0f}. A share of measured gaps, not a ranking of importance.", 13, fill=SOFT)
