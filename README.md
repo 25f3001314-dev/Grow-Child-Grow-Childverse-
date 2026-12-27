@@ -12,7 +12,7 @@ I made it for the [UN Third Youth Human Rights Challenge](https://www.ohchr.org/
 
 | What the Challenge wants | What this project does | See |
 |---|---|---|
-| Young voices and leadership | In the plan, people aged 18 to 26 lead the work. Two design ideas came from people aged 20 and 21 | [data/claims.csv](data/claims.csv) |
+| Young voices and leadership | In the plan, people aged 18 to 26 lead the work. Ideas from people aged 20 and 21 are in the design | [data/claims.csv](data/claims.csv) |
 | Practical new solutions | One small first step, a six-month trial plan and a cost for each child | [data/cost.csv](data/cost.csv), [data/pilot.csv](data/pilot.csv) |
 | Children taking part | In the plan, a council aged 12 to 17 can send back harmful rules | [icons/round-table.svg](icons/round-table.svg) |
 | Useful for discussion, from local to global | Data from 21 countries. Anyone can change the tables and run the code again | [data/](data/), [run.py](run.py) |
@@ -78,7 +78,7 @@ Each row in `claims.csv` has one of these words:
 
 ## Privacy
 
-There is no data about any single child here, only totals from published reports. Five people answered a question for this project. Their names and messages are not in this folder.
+There is no data about any single child here, only totals from published reports. Six people answered questions for this project. Their names and messages are not in this folder.
 
 ## Licence
 

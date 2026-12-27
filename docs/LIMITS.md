@@ -37,7 +37,7 @@ I would rather you hear this from me.
 
 **My own evidence**
 
-- Five people aged 20 and 21 answered my question. This is a small group of people I know. It shows ideas, not facts about all young people.
+- Six people aged 20 and 21 replied to me. Five answered one question, and the sixth answered a later one. This is a small group of people I know. It shows ideas, not facts about all young people.
 - What I wrote about Family Link and game adverts is my own experience.
 
 **Films**
