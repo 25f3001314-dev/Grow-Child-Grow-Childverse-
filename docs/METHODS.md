@@ -43,7 +43,7 @@ $$S_d = \frac{100}{3}\sum_{k=1}^{3}\frac{m_{kd}}{\sum_{j=1}^{13} m_{kj}}$$
 
 **Formula 5**
 
-$$s = \sqrt{\frac{\sum_d\sum_i (x_{di}-c_d)^2}{\sum_d (n_d-1)}}, \qquad c_d^{*} \sim N\!\left(c_d,\ \frac{s^2}{n_d}\right)$$
+$$s = \sqrt{\frac{\sum_d\sum_i (x_{di}-c_d)^2}{\sum_d (n_d-1)}}, \qquad c_d^{*} \sim N \left(c_d,\ \frac{s^2}{n_d}\right)$$
 
 - $x_{di}$ is the indicator on the logit scale
 - $s$ is the spread inside the areas. All areas share one spread, because an area with one indicator has no spread of its own
@@ -106,7 +106,7 @@ A count alone is not fair. An app with more users will have more cases. So I mea
 
 **Formula 10**
 
-$$U_a = N_{7\text{-}17}\,k_a + N_{18\text{-}21}\,y_a$$
+$$U_a = N_{7\text{-}17} \times k_a + N_{18\text{-}21} \times y_a$$
 
 **Formula 11**
 
