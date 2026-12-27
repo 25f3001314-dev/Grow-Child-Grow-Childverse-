@@ -44,7 +44,7 @@ The drawings have no faces, no skin colour and no real person.
 
 ## Fonts
 
-The entry uses Carlito, a free font whose letters have the same width as Calibri. It is under the SIL Open Font License 1.1. The font file is not in this folder.
+The entry uses Carlito, a free font whose letters have the same width as Calibri. The words that children say are in Courgette, a cursive font. Both are under the SIL Open Font License 1.1. The font files are not in this folder.
 
 ## Using them
 
