@@ -36,11 +36,11 @@ Read [docs/LIMITS.md](docs/LIMITS.md) before you use any of these numbers.
 ## What is inside
 
 - **Data**: tables on child needs, online abuse, risk by app, and cost
-- **Proof**: 125 claims from my entry, linked to 70 sources
+- **Proof**: 128 claims from my entry, linked to 73 sources
 - **Statistical analysis**: logit means, Monte Carlo and bootstrap ranges, crimes divided by users, and a geometric mean risk score for 6 apps
 - **Formulas**: 16 formulas, with the meaning of every letter
 - **Code**: a small Python program that makes the numbers and charts again
-- **Icons**: 18 drawings made for this project
+- **Icons**: 19 drawings made for this project
 - **Limits**: what is weak or still uncertain
 
 ## Run it

@@ -23,6 +23,7 @@ These pictures show a feature. They do not say that the app wants to harm childr
 | File | What it says |
 |---|---|
 | `growing-up.svg` | A child grows from a sitting baby to an adult, and the phone is always there. Used as a soft shadow behind the steps |
+| `speaking-up.svg` | One child speaks up for a puppy, a small child, a friend and itself. Beside it: practice, being asked, being heard |
 | `one-in-five.svg` | One child in five faced abuse online |
 | `three-layers.svg` | Three layers of safety around a child |
 | `round-table.svg` | Young people lead, and children can refuse a rule |
