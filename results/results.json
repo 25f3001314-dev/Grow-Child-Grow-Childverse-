@@ -1,0 +1,246 @@
+{
+  "needs": {
+    "indicators": 35,
+    "areas": 13,
+    "share": {
+      "Health and nutrition": 6.727493989207548,
+      "Economic security": 7.806666465375132,
+      "Safe environment": 9.188032077579763,
+      "Early brain development": 12.045583961309342,
+      "Emotional and mental health": 4.702771818203636,
+      "Education": 10.979162326737296,
+      "Play, rest and creativity": 5.30391307479793,
+      "Family and caregiving": 10.83164933841125,
+      "Relationships and community": 6.873281888143776,
+      "Equality, identity and dignity": 7.563898728579275,
+      "Participation and independence": 4.604112269569994,
+      "Safety from violence, and justice": 8.598512398499125,
+      "Digital safety": 4.77492166358593
+    },
+    "digital": 4.77492166358593,
+    "digital_low": 1.3602965539640335,
+    "digital_high": 11.259580796773108,
+    "digital_random_weights": [
+      0.12296217302098994,
+      18.278019416823508
+    ],
+    "digital_leave_one_out": [
+      5.0021395378036075,
+      5.42498940300748
+    ]
+  },
+  "what_happens": {
+    "unwanted_content": 73.1794285325063,
+    "on_social_media": 59.0,
+    "asked_for_sexual_talk_or_images": 44.06906561439087,
+    "images_shared": 19.68612346319662,
+    "in_online_games": 14.0
+  },
+  "who": {
+    "someone_known": 57.0,
+    "not_identified": 27.0,
+    "stranger": 16.0
+  },
+  "reasons": {
+    "knew_the_offender": {
+      "mean": 57.142857142857146,
+      "low": 51.61904761904762,
+      "high": 62.38095238095238,
+      "countries": 21
+    },
+    "told_no_one": {
+      "mean": 40.661904761904765,
+      "low": 34.776071428571434,
+      "high": 46.69047619047619,
+      "countries": 21
+    },
+    "first_met_online": {
+      "mean": 37.6888888888889,
+      "low": 30.422222222222217,
+      "high": 45.93333333333333,
+      "countries": 9
+    },
+    "offered_money_or_gifts": {
+      "mean": 25.965960120560847,
+      "low": 22.24559443393561,
+      "high": 29.402566824511986,
+      "countries": 21
+    },
+    "stranger": {
+      "mean": 15.714285714285714,
+      "low": 13.666666666666666,
+      "high": 17.761904761904763,
+      "countries": 21
+    },
+    "did_not_know_whom_to_tell": {
+      "mean": 9.810066666666668,
+      "low": 7.967728809523809,
+      "high": 11.602065595238097,
+      "countries": 21
+    },
+    "shame": {
+      "mean": 7.770361904761904,
+      "low": 5.864644404761904,
+      "high": 10.061770357142855,
+      "countries": 21
+    },
+    "thought_it_was_not_serious": {
+      "mean": 5.34935238095238,
+      "low": 3.8173982142857144,
+      "high": 7.090905833333333,
+      "countries": 21
+    },
+    "fear_of_trouble": {
+      "mean": 3.096185714285714,
+      "low": 2.315490119047619,
+      "high": 3.907775833333334,
+      "countries": 21
+    }
+  },
+  "one_in_five": {
+    "mean_of_countries": 18.435238095238095,
+    "all_children_together": 15.8341311827252,
+    "children_affected": 20318881,
+    "children_affected_million": 20.318881
+  },
+  "apps": {
+    "young_users_million": {
+      "Snapchat": 7.1147673000000005,
+      "Instagram": 6.82784002,
+      "Facebook": 5.54154413,
+      "WhatsApp": 8.217658830000001,
+      "TikTok": 8.19160585,
+      "YouTube": 8.79845726
+    },
+    "crimes_per_million": {
+      "Snapchat": 512.7363757912364,
+      "Instagram": 123.02572959229938,
+      "Facebook": 96.90439837749699,
+      "WhatsApp": 55.61194610947361,
+      "TikTok": 29.90866558844503,
+      "YouTube": 37.506575328866234
+    },
+    "divide": {
+      "Snapchat": 60,
+      "Instagram": 14,
+      "Facebook": 11,
+      "WhatsApp": 7,
+      "TikTok": 4,
+      "YouTube": 4
+    },
+    "joined": {
+      "Snapchat": 27,
+      "Instagram": 19,
+      "Facebook": 23,
+      "WhatsApp": 16,
+      "TikTok": 8,
+      "YouTube": 7
+    },
+    "other_apps_crimes": 1281,
+    "check_simple_mean": {
+      "Snapchat": 31,
+      "Instagram": 17,
+      "Facebook": 22,
+      "WhatsApp": 16,
+      "TikTok": 8,
+      "YouTube": 6
+    },
+    "check_without": {
+      "count": {
+        "Snapchat": 41,
+        "Instagram": 18,
+        "Facebook": 16,
+        "WhatsApp": 12,
+        "TikTok": 7,
+        "YouTube": 6
+      },
+      "divide": {
+        "Snapchat": 15,
+        "Instagram": 19,
+        "Facebook": 27,
+        "WhatsApp": 21,
+        "TikTok": 11,
+        "YouTube": 7
+      },
+      "ask": {
+        "Snapchat": 29,
+        "Instagram": 19,
+        "Facebook": 25,
+        "WhatsApp": 14,
+        "TikTok": 7,
+        "YouTube": 6
+      }
+    },
+    "check_all_ages": {
+      "Snapchat": 69,
+      "Instagram": 11,
+      "Facebook": 7,
+      "WhatsApp": 5,
+      "TikTok": 5,
+      "YouTube": 3
+    },
+    "check_children_only": {
+      "Snapchat": 60,
+      "Instagram": 16,
+      "Facebook": 11,
+      "WhatsApp": 6,
+      "TikTok": 3,
+      "YouTube": 4
+    }
+  },
+  "distress": {
+    "suicidal": {
+      "average_ratio": 3.833710724308682,
+      "low": 3.0302367840370543,
+      "high": 4.850227544957317,
+      "i_squared": 90.78178873170172,
+      "median_ratio": 3.81,
+      "linked_share": 25.63795200970871
+    },
+    "selfharm": {
+      "average_ratio": 4.4652749051050264,
+      "low": 3.3366785809041732,
+      "high": 5.975607027979817,
+      "i_squared": 83.53505625162963,
+      "median_ratio": 4.13,
+      "linked_share": 34.69242745634842
+    }
+  },
+  "reports_growth": 31.706488506397918,
+  "failures": {
+    "by_size": {
+      "1": {
+        "groups": 14,
+        "help_stops": 0
+      },
+      "2": {
+        "groups": 91,
+        "help_stops": 0
+      },
+      "3": {
+        "groups": 364,
+        "help_stops": 0
+      },
+      "4": {
+        "groups": 1001,
+        "help_stops": 9
+      }
+    },
+    "tested_1_to_3": 469,
+    "stops_1_to_3": 0
+  },
+  "rules": {
+    "approaches": 2250,
+    "avoid_strangers_missed": 1800,
+    "judge_the_request_missed": 375,
+    "judge_request_and_silence_missed": 75
+  },
+  "money": {
+    "low_per_child": 9.1,
+    "high_per_child": 20.6,
+    "one_cent_of_ads_million": 110.0,
+    "times_the_need": 5.339805825242719,
+    "pilot": 230152.299675,
+    "pilot_thousand": 230.152299675
+  }
+}

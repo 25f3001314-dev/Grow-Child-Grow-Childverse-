@@ -1,0 +1,404 @@
+{
+ "name": "grow-child-grow-childverse",
+ "title": "Grow Child Grow (Childverse)",
+ "version": "1.0.0",
+ "created": "2026-12-27T00:00:00Z",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "needs",
+   "path": "data/needs.csv",
+   "title": "Donut: 35 indicators in 13 areas",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "area",
+      "type": "string"
+     },
+     {
+      "name": "indicator",
+      "type": "string"
+     },
+     {
+      "name": "percent",
+      "type": "number",
+      "description": "percent who face a gap"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "countries",
+   "path": "data/countries.csv",
+   "title": "UNICEF 2026 results for 21 countries",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string"
+     },
+     {
+      "name": "affected_percent",
+      "type": "number",
+      "description": "percent of children aged 12-17 who use the internet, past year"
+     },
+     {
+      "name": "affected_children",
+      "type": "number",
+      "description": "number of children"
+     },
+     {
+      "name": "offered_money_children",
+      "type": "number",
+      "description": "number of children"
+     },
+     {
+      "name": "offender_known",
+      "type": "number",
+      "description": "out of 100 cases"
+     },
+     {
+      "name": "offender_stranger",
+      "type": "number",
+      "description": "out of 100 cases"
+     },
+     {
+      "name": "told_no_one",
+      "type": "number",
+      "description": "out of 100 cases"
+     },
+     {
+      "name": "first_met_online",
+      "type": "number",
+      "description": "out of 100 cases, 9 countries"
+     },
+     {
+      "name": "silent_did_not_know_whom",
+      "type": "number",
+      "description": "out of 100 children who told no one"
+     },
+     {
+      "name": "silent_shame",
+      "type": "number",
+      "description": "out of 100 children who told no one"
+     },
+     {
+      "name": "silent_not_serious",
+      "type": "number",
+      "description": "out of 100 children who told no one"
+     },
+     {
+      "name": "silent_fear_of_trouble",
+      "type": "number",
+      "description": "out of 100 children who told no one"
+     },
+     {
+      "name": "suicidal_rr",
+      "type": "number",
+      "description": "suicidal thoughts: times as common among affected children, estimate"
+     },
+     {
+      "name": "suicidal_low",
+      "type": "number",
+      "description": "suicidal thoughts: times as common among affected children, lower 95% end"
+     },
+     {
+      "name": "suicidal_high",
+      "type": "number",
+      "description": "suicidal thoughts: times as common among affected children, upper 95% end"
+     },
+     {
+      "name": "selfharm_rr",
+      "type": "number",
+      "description": "self-harm: times as common among affected children, estimate"
+     },
+     {
+      "name": "selfharm_low",
+      "type": "number",
+      "description": "self-harm: times as common among affected children, lower 95% end"
+     },
+     {
+      "name": "selfharm_high",
+      "type": "number",
+      "description": "self-harm: times as common among affected children, upper 95% end"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "totals",
+   "path": "data/totals.csv",
+   "title": "Single numbers used in the ratios",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "where",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "apps",
+   "path": "data/apps.csv",
+   "title": "Three ways to measure risk by app. Empty means no number was found",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "app",
+      "type": "string"
+     },
+     {
+      "name": "unicef_of_100_cases",
+      "type": "number",
+      "description": "UNICEF 2026, Table A14"
+     },
+     {
+      "name": "police_crimes",
+      "type": "number",
+      "description": "image crimes naming the app, 2023/24, 20 of 43 forces"
+     },
+     {
+      "name": "use_8_to_17",
+      "type": "number",
+      "description": "UK, percent using the app"
+     },
+     {
+      "name": "use_16_to_24",
+      "type": "number",
+      "description": "UK, percent using the app"
+     },
+     {
+      "name": "uk_users_million",
+      "type": "number",
+      "description": "all ages, used only as a check"
+     },
+     {
+      "name": "thorn_of_100_users",
+      "type": "number",
+      "description": "Thorn, Figure 8, ages 9-17, US"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "uk-population",
+   "path": "data/uk_population.csv",
+   "title": "People in the UK by single year of age, mid-2024",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "age",
+      "type": "number"
+     },
+     {
+      "name": "people",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "cost",
+   "path": "data/cost.csv",
+   "title": "Cost for each child, each year",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "item",
+      "type": "string"
+     },
+     {
+      "name": "usd_per_child_per_year",
+      "type": "number"
+     },
+     {
+      "name": "basis",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "pilot",
+   "path": "data/pilot.csv",
+   "title": "Cost of the six-month trial, before 15% spare",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "item",
+      "type": "string"
+     },
+     {
+      "name": "count",
+      "type": "number"
+     },
+     {
+      "name": "unit_cost_usd",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "sources",
+   "path": "data/sources.csv",
+   "title": "Every source, its link and how it was checked",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "publisher",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "how_checked",
+      "type": "string",
+      "description": "opened, search result or title only"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "claims",
+   "path": "data/claims.csv",
+   "title": "Every claim in the entry and its proof",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "page",
+      "type": "number"
+     },
+     {
+      "name": "claim",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "source, calculated, estimate or experience"
+     },
+     {
+      "name": "sources",
+      "type": "string"
+     },
+     {
+      "name": "where",
+      "type": "string"
+     },
+     {
+      "name": "check",
+      "type": "string",
+      "description": "where the value is in results/results.json"
+     },
+     {
+      "name": "digits",
+      "type": "number",
+      "description": "decimal places used in the entry"
+     },
+     {
+      "name": "limit",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}

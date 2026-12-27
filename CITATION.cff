@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Grow Child Grow (Childverse): data, formulas and code"
+type: software
+authors:
+  - family-names: "Mishra"
+    given-names: "Ashutosh Shri"
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT

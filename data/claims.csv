@@ -1,0 +1,126 @@
+id,page,claim,value,kind,sources,where,check,digits,limit
+C001,1,"Digital safety's share of 13 needs, out of 100",4.8,calculated,UNICEF26 UNESCO24 HBSC24,data/needs.csv,needs.digital,1,"share of measured gaps, not importance"
+C002,1,Lower end of the 95% range,1,calculated,,,needs.digital_low,0,
+C003,1,Upper end of the 95% range,11,calculated,,,needs.digital_high,0,
+C004,1,Number of indicators,35,calculated,,data/needs.csv,needs.indicators,0,
+C005,1,Early brain development,12.0,calculated,,,needs.share.Early brain development,1,
+C006,1,Education,11.0,calculated,,,needs.share.Education,1,
+C007,1,Family and caregiving,10.8,calculated,,,needs.share.Family and caregiving,1,
+C008,1,Safe environment,9.2,calculated,,,needs.share.Safe environment,1,all ages in the source
+C009,1,"Safety from violence, and justice",8.6,calculated,,,"needs.share.Safety from violence, and justice",1,
+C010,1,Economic security,7.8,calculated,,,needs.share.Economic security,1,
+C011,1,"Equality, identity and dignity",7.6,calculated,,,"needs.share.Equality, identity and dignity",1,one indicator only
+C012,1,Relationships and community,6.9,calculated,,,needs.share.Relationships and community,1,one indicator only
+C013,1,Health and nutrition,6.7,calculated,,,needs.share.Health and nutrition,1,
+C014,1,"Play, rest and creativity",5.3,calculated,,,"needs.share.Play, rest and creativity",1,
+C015,1,Emotional and mental health,4.7,calculated,,,needs.share.Emotional and mental health,1,one indicator only
+C016,1,Participation and independence,4.6,calculated,,,needs.share.Participation and independence,1,one indicator only
+C017,1,Quote: This is the first time that I am telling this aloud,,source,UNICEF26,p. 28,,,
+C018,1,What young survivors ask of us,,source,ECPAT22,"33 conversations, 5 countries",,,in my words
+C019,1,Omegle was named in more than 50 cases in two years,50,source,OMEGLE23,"BBC count, quoted by CBC",,,
+C020,1,"Harish Iyer, Sridevi and the 2012 television show",,source,IYER12,,,,he has told this story in public himself
+C021,1,"People who view abuse images and first saw them as children, out of 100",65,source,NURMI24,"11,470 replies",,,people who chose to answer a survey on Tor
+C022,1,Most abused children never become offenders,,source,CUTAJAR11,"77 of 100 had no offence, 2,759 people",,,Australia; risk was still higher than for others
+C023,2,"Parents who used a screen for feeding, out of 100",66,source,LUCKNOW,"650 parents, ages 2 to 5",,,
+C024,2,"Parents who used a screen to calm, out of 100",46,source,SINGH26,45.8 of 100,,,"counted among 251 of the 282 children, those who used screens"
+C025,2,"Toddlers who chose the content, out of 100",86,source,SINGH26,,,,"counted among 251 of the 282 children, those who used screens"
+C026,2,"Teenagers who used a phone to study that week, out of 100",57,source,ASER24,"rural India, ages 14 to 16",,,
+C027,2,"Boys who own a phone, out of 100",36,source,ASER24,36.2,,,
+C028,2,"Girls who own a phone, out of 100",27,source,ASER24,26.9,,,
+C029,2,"Saw pornography by age 11, out of 100 who had seen it",27,source,CCE23,"survey of ages 16 to 21, England",,,
+C030,2,Likes wake the brain's reward area,,source,SHERMAN16,32 teenagers,,,small study
+C031,2,The part that says enough is still growing,,source,CASEY08,,,,
+C032,2,Children stop less when the next video starts by itself,,source,HINIKER18,24 families,,,small study
+C033,2,"Views of Baby Shark Dance, billion",17.7,source,YOUTUBE26,"counter, December 2026",,,"views, not viewers"
+C034,2,"Online enticement reports, 2021",44155,source,NCMEC,,,,"reports, not children"
+C035,2,"Online enticement reports, 2022",80524,source,NCMEC,,,,
+C036,2,"Online enticement reports, 2023",186819,source,NCMEC,,,,
+C037,2,"Online enticement reports, 2024",546333,source,NCMEC,,,,
+C038,2,"Online enticement reports, 2025, million",1.4,source,NCMEC,,,,a 2024 law raised reporting
+C039,2,Times more reports in four years,32,calculated,NCMEC,"1,400,000 / 44,155",reports_growth,0,
+C040,2,"Accounts closed in Australia, million",4.7,source,ESAFETY26A,,,,
+C041,2,"Children still using these apps, out of 10",8,source,ESAFETY26B,"81.5 of 100, three months later",,,
+C042,2,Quote: advancing faster than the safeguards,,source,UN61,para. 31,,,
+C043,2,Quote: safety and freedom are not at odds,,source,COURTQ26 COURT26,,,,other petitions are still open
+C044,2,A teenager swallowed a phone out of fear,,source,DH26,,,,not an abuse case
+C045,2,One survivor hid abuse to keep her computer,,source,UNICEF26,p. 27,,,
+C046,2,Another was blamed for years,,source,UNICEF26,p. 32,,,
+C047,2,Game adverts to chat with lonely women,,experience,,my own experience,,,one person's experience
+C048,2,Gaps in Google Family Link,,experience,GOOGLE,my own experience; Google Help on the screen,,,one person's experience
+C049,2,Dating adverts in apps rated for everyone,,source,ZHAO23,"adverts from 8,971 apps",,,
+C050,2,"Tobacco in films, Delhi: over twice the odds",,source,ARORA11,"3,956 students",,,KULKARNI21 found no link in southern India
+C051,2,"New teen smokers linked to films, out of 100",37,source,WHO16,studies in the US,,,"tobacco only, not other drugs"
+C052,3,"Children affected in one year, million",20,calculated,UNICEF26,"Table A01, 21 countries",one_in_five.children_affected_million,0,
+C053,3,"Mean of 21 countries, percent (one in five)",18,calculated,UNICEF26,Table A01,one_in_five.mean_of_countries,0,"counting all children together gives 16, closer to one in six"
+C054,3,"Shown sexual content they did not want, out of 100",73,calculated,UNICEF26,"Tables A01, A02",what_happens.unwanted_content,0,assumes one case per child
+C055,3,"Reached on social media, out of 100",59,source,UNICEF26,Table A13,what_happens.on_social_media,0,
+C056,3,"Asked for sexual talk or images, out of 100",44,calculated,UNICEF26,"Tables A01, A03",what_happens.asked_for_sexual_talk_or_images,0,assumes one case per child
+C057,3,"Images shared without permission, out of 100",20,calculated,UNICEF26,p. 16,what_happens.images_shared,0,assumes one case per child
+C058,3,"Reached in online games, out of 100",14,source,UNICEF26,Table A13,what_happens.in_online_games,0,
+C059,3,"Offender known to the child, out of 100",57,source,UNICEF26,p. 22,who.someone_known,0,
+C060,3,"Offender not identified, out of 100",27,source,UNICEF26,p. 22,who.not_identified,0,
+C061,3,"Offender a stranger, out of 100",16,source,UNICEF26,p. 22,who.stranger,0,
+C062,3,Told no one,41,calculated,UNICEF26,Table A15,reasons.told_no_one.mean,0,
+C063,3,First met online,38,calculated,UNICEF26,Table A12,reasons.first_met_online.mean,0,9 countries
+C064,3,Offered money or gifts,26,calculated,UNICEF26,"Tables A01, A04",reasons.offered_money_or_gifts.mean,0,assumes one case per child
+C065,3,Did not know whom to tell,10,calculated,UNICEF26,"Tables A15, A17",reasons.did_not_know_whom_to_tell.mean,0,
+C066,3,Shame,8,calculated,UNICEF26,"Tables A15, A17",reasons.shame.mean,0,
+C067,3,Thought it was not serious,5,calculated,UNICEF26,"Tables A15, A17",reasons.thought_it_was_not_serious.mean,0,
+C068,3,Fear of trouble,3,calculated,UNICEF26,"Tables A15, A17",reasons.fear_of_trouble.mean,0,
+C069,3,"Told a friend, out of 100",23,source,UNICEF26,p. 30,,,
+C070,3,"Reached a helpline, out of 100",1,source,UNICEF26,"p. 30, under 1 for all authorities",,,
+C071,3,"Children in deepfakes, million",1.2,source,UNICEF26B,11 countries,,,
+C072,3,"AI abuse reports rose from 6,835 to 440,419",,source,UN61,para. 32,,,
+C073,3,"UK grooming crimes on Snapchat, out of 100 with a known app",40,source,NSPCC25B,"2,111 crimes",,,
+C074,3,"Snapchat users in India, million",250,source,SNAP25,,,,
+C075,3,"UK children who got past an age check, out of 100",39,source,DSIT26,"2,299 children, ages 11 to 17",,,
+C076,3,Money trouble raises the risk,,source,IPS26 UNICEF26,,,,
+C077,3,"Snapchat, way 1, count the cases",13,source,UNICEF26,Table A14,,,one case can name several apps
+C078,3,"Snapchat, way 2, divide by users",60,estimate,NSPCC25A FACTNI25 POST26 OFCOM26 OFCOM24 ONS24,data/apps.csv,apps.divide.Snapchat,0,"20 of 43 police forces answered; app named in 7,338 of 38,685 crimes; users are for all of the UK"
+C079,3,"Snapchat, way 3, ask the children",19,source,THORN26,Figure 8,,,"US, ages 9 to 17"
+C080,3,"Snapchat, joined score",27,estimate,,,apps.joined.Snapchat,0,"a guide, not a probability"
+C081,3,"Facebook, way 1, count the cases",50,source,UNICEF26,Table A14,,,one case can name several apps
+C082,3,"Facebook, way 2, divide by users",11,estimate,NSPCC25A FACTNI25 POST26 OFCOM26 OFCOM24 ONS24,data/apps.csv,apps.divide.Facebook,0,"20 of 43 police forces answered; app named in 7,338 of 38,685 crimes; users are for all of the UK"
+C083,3,"Facebook, way 3, ask the children",15,source,THORN26,Figure 8,,,"US, ages 9 to 17"
+C084,3,"Facebook, joined score",23,estimate,,,apps.joined.Facebook,0,"a guide, not a probability"
+C085,3,"Instagram, way 1, count the cases",24,source,UNICEF26,Table A14,,,one case can name several apps
+C086,3,"Instagram, way 2, divide by users",14,estimate,NSPCC25A FACTNI25 POST26 OFCOM26 OFCOM24 ONS24,data/apps.csv,apps.divide.Instagram,0,"20 of 43 police forces answered; app named in 7,338 of 38,685 crimes; users are for all of the UK"
+C087,3,"Instagram, way 3, ask the children",15,source,THORN26,Figure 8,,,"US, ages 9 to 17"
+C088,3,"Instagram, joined score",19,estimate,,,apps.joined.Instagram,0,"a guide, not a probability"
+C089,3,"WhatsApp, way 1, count the cases",29,source,UNICEF26,Table A14,,,one case can name several apps
+C090,3,"WhatsApp, way 2, divide by users",7,estimate,NSPCC25A FACTNI25 POST26 OFCOM26 OFCOM24 ONS24,data/apps.csv,apps.divide.WhatsApp,0,"20 of 43 police forces answered; app named in 7,338 of 38,685 crimes; users are for all of the UK"
+C091,3,"WhatsApp, way 3, ask the children",15,source,THORN26,Figure 8,,,"US, ages 9 to 17"
+C092,3,"WhatsApp, joined score",16,estimate,,,apps.joined.WhatsApp,0,"a guide, not a probability"
+C093,3,"TikTok, way 1, count the cases",12,source,UNICEF26,Table A14,,,one case can name several apps
+C094,3,"TikTok, way 2, divide by users",4,estimate,NSPCC25A FACTNI25 POST26 OFCOM26 OFCOM24 ONS24,data/apps.csv,apps.divide.TikTok,0,"20 of 43 police forces answered; app named in 7,338 of 38,685 crimes; users are for all of the UK"
+C095,3,"TikTok, way 3, ask the children",10,source,THORN26,Figure 8,,,"US, ages 9 to 17"
+C096,3,"TikTok, joined score",8,estimate,,,apps.joined.TikTok,0,"a guide, not a probability"
+C097,3,"YouTube, way 1, count the cases",9,source,UNICEF26,Table A14,,,one case can name several apps
+C098,3,"YouTube, way 2, divide by users",4,estimate,NSPCC25A FACTNI25 POST26 OFCOM26 OFCOM24 ONS24,data/apps.csv,apps.divide.YouTube,0,"20 of 43 police forces answered; app named in 7,338 of 38,685 crimes; users are for all of the UK"
+C099,3,"YouTube, way 3, ask the children",6,source,THORN26,Figure 8,,,"US, ages 9 to 17"
+C100,3,"YouTube, joined score",7,estimate,,,apps.joined.YouTube,0,"a guide, not a probability"
+C101,3,"Telegram, way 1",5,source,UNICEF26,Table A14,,,
+C102,3,"Telegram, way 3",17,source,THORN26,Figure 8,,,"no police number, so no joined score"
+C103,3,"Other apps, crimes",1281,calculated,NSPCC25A FACTNI25,"7,338 less the six apps",apps.other_apps_crimes,0,
+C104,4,Groups of one to three failures tested,469,calculated,,childverse/safety.py,failures.tested_1_to_3,0,on paper only
+C105,4,"Of these, help stops in",0,calculated,,,failures.stops_1_to_3,0,only if the parts are truly independent
+C106,4,Invented approaches tested,2250,calculated,,,rules.approaches,0,"tests the words of a rule, not children"
+C107,4,Avoid strangers missed,1800,calculated,,,rules.avoid_strangers_missed,0,
+C108,4,Judge the request and silence missed,75,calculated,,,rules.judge_request_and_silence_missed,0,what is left is friendly talk
+C109,4,"Check after 1 day: threats can start in 24 hours, out of 100",30,source,THORN25,,,,
+C110,4,Check after 7 days,,estimate,,my own choice,,,no study behind this day
+C111,4,Check after 30 days: trauma can first be diagnosed,,source,UW21,,,,
+C112,4,Check after 90 days: most recovery is in three months,,source,DWORKIN23,22 samples,,,mostly not children
+C113,4,"Check after 180 days: threats over six months, 1 in 4 minors",,source,WOLAK18,,,,
+C114,4,Companies do not build in safety,,source,UN61,para. 49,,,
+C115,5,"Adverts shown to US under-18s, billion dollars",11,source,RAFFOUL23,"six platforms, 2022",,,"a model, not company accounts"
+C116,5,"UNICEF child protection, million dollars",934,source,UNICEF25,"156 countries, 2025",,,
+C117,5,"Low cost for each child, dollars a year",9.1,estimate,,data/cost.csv,money.low_per_child,1,my estimate
+C118,5,"High cost for each child, dollars a year",21,estimate,KIVELA13,9.1 - 2 + 13.5,money.high_per_child,0,"my estimate; the 13.50 is in 2009 dollars, so today it would cost more"
+C119,5,"One cent of each advert dollar, million dollars",110,calculated,RAFFOUL23,11 billion x 0.01,money.one_cent_of_ads_million,0,
+C120,5,Times what First Friend would need,5,calculated,,110 / 20.6,money.times_the_need,0,about 4 if the 13.50 is raised by half for inflation
+C121,5,"Six-month trial, thousand dollars",230,estimate,,data/pilot.csv,money.pilot_thousand,0,"my estimate, with 15% spare"
+C122,5,Deaths fell from 14 to 8 in 100 with a 60-minute rule,,source,KOTWAL15,13.7 to 7.6,,,other care also improved
+C123,5,Iceland: convictions more than doubled,,source,BARNAHUS16,,,,
+C124,5,Lithuania checks staff again every six months,,source,UN61,para. 38,,,
+C125,5,Five people aged 20 and 21 answered my question,5,experience,,December 2026,,,small and not random; no names are kept here

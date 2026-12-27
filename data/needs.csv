@@ -1,0 +1,36 @@
+area,indicator,percent,source,note
+Health and nutrition,"Stunted growth, under 5",23.2,JME25,
+Health and nutrition,"Wasting, under 5",6.6,JME25,
+Health and nutrition,"Overweight, under 5",5.5,JME25,
+Health and nutrition,Missed third DTP vaccine dose,15.0,WHO26A,
+Health and nutrition,Missed first measles dose,16.0,WHO26A,
+Health and nutrition,Missed second measles dose,23.0,WHO26A,
+Health and nutrition,"Too little physical activity, 11-17",86.0,WHO26B,
+Economic security,"Extreme poverty, under $3 a day",19.2,SOWC25,
+Economic security,"Poverty, under $8.30 a day (1.4 billion)",65.2,SOWC25,"1.4 billion children, turned into a percent here"
+Economic security,Severe deprivation in 2+ basic needs,20.0,SOWC25,source says more than 1 in 5
+Economic security,"Child labour, 5-17",7.8,ILO24,
+Safe environment,No safely managed drinking water,26.0,JMP25,"all ages, not only children"
+Safe environment,No safely managed sanitation,42.0,JMP25,"all ages, not only children"
+Safe environment,No basic hygiene service,20.0,JMP25,"all ages, not only children"
+Early brain development,"Not developmentally on track, 2-4",33.3,SDG25,
+Early brain development,"Too little stimulation at home, 2-4",40.0,UNICEF24A,
+Emotional and mental health,"Mental health condition, 10-19",14.3,WHO25A,
+Education,Out of school (1 in 6),16.7,GEM26,
+Education,Do not complete secondary (1 in 3),33.3,GEM26,
+Education,Cannot read a simple text at 10,53.0,WB21,low- and middle-income countries
+"Play, rest and creativity","No play with caregivers, 2-4",20.0,UNICEF24A,
+"Play, rest and creativity","No toys at home, under 5",12.5,UNICEF24A,
+Family and caregiving,"Violent discipline at home, under 5",60.0,UNICEF24A,
+Family and caregiving,"No reading, stories or songs at home",10.0,UNICEF24A,
+Relationships and community,"Loneliness, 13-17",20.9,WHO25B,
+"Equality, identity and dignity","Birth not registered, under 5",23.0,UNICEF24B,
+Participation and independence,"No internet use, 15-24",14.0,ITU26,
+"Safety from violence, and justice","Rape or sexual assault before 18, girls",12.5,UNICEF24C,
+"Safety from violence, and justice","Rape or sexual assault before 18, boys",9.1,UNICEF24C,
+"Safety from violence, and justice",Bullied at school in the past month,32.0,UNESCO19,
+"Safety from violence, and justice",In a physical fight in the past year,36.0,UNESCO19,
+"Safety from violence, and justice",Physically attacked in the past year,32.4,UNESCO19,
+Digital safety,"Online sexual abuse in a year, 12-17",18.4,UNICEF26,mean of 21 countries
+Digital safety,"Cyberbullying, global",10.0,UNESCO24,
+Digital safety,"Cyberbullying, 44 countries",15.0,HBSC24,
